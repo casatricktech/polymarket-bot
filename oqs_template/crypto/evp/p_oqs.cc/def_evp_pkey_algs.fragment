@@ -1,7 +1,0 @@
-{% for sig in config['sigs'] %}
-const EVP_PKEY_ALG *EVP_pkey_{{ sig['name'] }}(void) {
-  static const EVP_PKEY_ALG kAlg = { &bssl::{{ sig['name'] }}_asn1_meth, &bssl::{{ sig['name'] }}_pkey_meth };
-  return &kAlg;
-}
-{%- endfor %}
-

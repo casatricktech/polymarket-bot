@@ -1,4 +1,0 @@
-{%- for sig in config['sigs'] %}
-    case EVP_PKEY_{{ sig['name']|upper }}:
-{%- endfor %}
-

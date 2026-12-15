@@ -1,6 +1,0 @@
-{%- for sig in config['sigs'] %}
-    case EVP_PKEY_{{ sig['name']|upper }}:
-      algo_obj = OBJ_nid2obj(NID_{{ sig['name'] }});
-      break;
-{%- endfor %}
-
